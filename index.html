@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Biswajit Adhikarry | Expert Astrology & Vastu Courses</title>
+    <meta name="description" content="Master Vedic Astrology and Vastu Shastra with professional astrologer Sri Biswajit Adhikarry. Online and offline courses available.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0D1B2A;
+            --navy-light: #1A2E44;
+            --saffron: #E8A020;
+            --saffron-hover: #F0B240;
+            --cream: #FAF3E0;
+            --parchment: #F5EDD6;
+            --crimson: #8B1A1A;
+            --text-dark: #2A2A2A;
+            --text-light: #FFFFFF;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Hind', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6, .cinzel {
+            font-family: 'Cinzel', serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Reusables */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: var(--navy);
+            line-height: 1.2;
+        }
+
+        .section-title.light {
+            color: var(--text-light);
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            margin-bottom: 50px;
+            opacity: 0.8;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-subtitle.light {
+            color: #d1d8e0;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 32px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            font-family: 'Hind', sans-serif;
+            gap: 10px;
+        }
+
+        .btn svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        .btn-primary {
+            background-color: var(--saffron);
+            color: var(--navy);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--saffron-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(232, 160, 32, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--saffron);
+            border-color: var(--saffron);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--saffron);
+            color: var(--navy);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(232, 160, 32, 0.2);
+        }
+
+        .btn-navy {
+            background-color: var(--navy);
+            color: var(--text-light);
+        }
+
+        .btn-navy:hover {
+            background-color: var(--navy-light);
+            box-shadow: 0 8px 20px rgba(13, 27, 42, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .btn-white {
+            background-color: white;
+            color: var(--navy);
+        }
+        
+        .btn-white:hover {
+            background-color: #f1f1f1;
+            transform: translateY(-2px);
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(13, 27, 42, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 15px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transition: var(--transition);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--saffron);
+            letter-spacing: 1px;
+        }
+
+        /* Floating WA */
+        .floating-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: var(--transition);
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1) translateY(-5px);
+            background-color: #1ebe57;
+        }
+
+        .floating-wa svg {
+            width: 35px;
+            height: 35px;
+            fill: currentColor;
+        }
+
+        /* Hero */
+        .hero {
+            background-color: var(--navy);
+            color: var(--text-light);
+            padding: 180px 0 120px;
+            position: relative;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at center, rgba(232, 160, 32, 0.05) 0%, transparent 70%);
+            z-index: 1;
+        }
+
+        .mandala-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 900px;
+            height: 900px;
+            margin-top: -450px;
+            margin-left: -450px;
+            opacity: 0.04;
+            animation: rotate 80s linear infinite;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23E8A020' d='M50 0L53 40L93 25L60 50L93 75L53 60L50 100L47 60L7 75L40 50L7 25L47 40Z'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23E8A020' stroke-width='2'/%3E%3Ccircle cx='50' cy='50' r='45' fill='none' stroke='%23E8A020' stroke-width='1' stroke-dasharray='4 4'/%3E%3C/svg%3E");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 1;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            color: var(--saffron);
+            font-size: 16px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            display: block;
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 24px;
+            line-height: 1.15;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 50px;
+            color: #d1d8e0;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 30px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 36px;
+            color: var(--saffron);
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 15px;
+            color: #a0aec0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--cream);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            padding: 20px 0 0 20px;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: calc(100% - 20px);
+            height: calc(100% - 20px);
+            border: 3px solid var(--saffron);
+            border-radius: 6px;
+            z-index: 1;
+        }
+
+        .about-content h2 {
+            font-size: 40px;
+            color: var(--navy);
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .about-content p {
+            margin-bottom: 24px;
+            font-size: 18px;
+            color: #4a5568;
+        }
+
+        .credentials-list {
+            margin: 30px 0 40px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .credentials-list li {
+            font-size: 17px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--navy);
+            font-weight: 500;
+            background: white;
+            padding: 12px 20px;
+            border-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            border-left: 3px solid var(--saffron);
+        }
+
+        /* Courses Section */
+        .courses {
+            background-color: var(--navy);
+            color: var(--text-light);
+        }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .course-card {
+            background-color: var(--navy-light);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 6px;
+            padding: 35px 30px;
+            position: relative;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            z-index: 1;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border-color: rgba(232, 160, 32, 0.4);
+        }
+
+        .badge {
+            position: absolute;
+            top: -14px;
+            right: 25px;
+            background-color: var(--saffron);
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 16px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 2;
+        }
+
+        .course-title {
+            font-size: 24px;
+            color: var(--saffron);
+            margin-bottom: 20px;
+            line-height: 1.3;
+            min-height: 60px;
+        }
+
+        .course-features {
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+
+        .course-features li {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: #d1d8e0;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .course-features li svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--saffron);
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        .course-price {
+            font-size: 32px;
+            color: white;
+            margin-bottom: 25px;
+            font-weight: 700;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 25px;
+        }
+
+        .course-card .btn {
+            width: 100%;
+        }
+
+        /* Offline Course Card */
+        .offline-card {
+            grid-column: 1 / -1;
+            background-color: var(--crimson);
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            border-color: rgba(255,255,255,0.1);
+        }
+        
+        .offline-card:hover {
+            border-color: rgba(255,255,255,0.3);
+            box-shadow: 0 20px 40px rgba(139, 26, 26, 0.4);
+        }
+
+        .offline-card .course-title {
+            color: white;
+            min-height: auto;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .offline-card .badge {
+            background-color: white;
+            color: var(--crimson);
+            top: 25px;
+            right: 30px;
+        }
+
+        .offline-card-left {
+            flex: 1;
+        }
+
+        .offline-card-right {
+            text-align: right;
+            min-width: 280px;
+            border-left: 1px solid rgba(255,255,255,0.2);
+            padding-left: 40px;
+        }
+
+        .offline-card .course-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 0;
+            margin-top: 15px;
+        }
+
+        .offline-card .course-features li {
+            margin-bottom: 0;
+            color: #ffe0e0;
+        }
+        
+        .offline-card .course-features li svg {
+            fill: white;
+        }
+
+        .offline-card .course-price {
+            border: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background-color: var(--cream);
+            position: relative;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 40px 30px;
+            background-color: white;
+            border-radius: 6px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            transition: var(--transition);
+            border-bottom: 3px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            border-bottom-color: var(--saffron);
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(232, 160, 32, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--saffron);
+        }
+
+        .feature-icon svg {
+            width: 30px;
+            height: 30px;
+            fill: currentColor;
+        }
+
+        .feature-title {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--navy);
+            font-weight: 700;
+        }
+        
+        .feature-desc {
+            color: #666;
+            font-size: 15px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--navy);
+            color: white;
+            background-image: radial-gradient(circle at top right, rgba(232, 160, 32, 0.05) 0%, transparent 60%);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: var(--navy-light);
+            padding: 35px 30px;
+            border-radius: 6px;
+            position: relative;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: var(--transition);
+        }
+        
+        .testimonial-card:hover {
+            border-color: rgba(232, 160, 32, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .stars {
+            color: var(--saffron);
+            font-size: 20px;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #d1d8e0;
+            margin-bottom: 25px;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .student-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+        }
+
+        .student-avatar {
+            width: 45px;
+            height: 45px;
+            background-color: var(--saffron);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: var(--navy);
+            font-size: 18px;
+        }
+
+        .student-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .student-name {
+            font-weight: 600;
+            color: white;
+            font-size: 16px;
+        }
+
+        .student-city {
+            font-size: 14px;
+            color: #a0aec0;
+        }
+
+        /* Form Section */
+        .registration {
+            background-color: var(--parchment);
+            color: var(--navy);
+            position: relative;
+        }
+        
+        .registration::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .form-container {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 50px 60px;
+            border-radius: 6px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+            position: relative;
+            z-index: 2;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+        
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--navy);
+            font-size: 15px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #e2e8f0;
+            border-radius: 4px;
+            font-family: 'Hind', sans-serif;
+            font-size: 16px;
+            transition: var(--transition);
+            background-color: #f8fafc;
+            color: var(--text-dark);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--saffron);
+            background-color: white;
+            box-shadow: 0 0 0 4px rgba(232, 160, 32, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230D1B2A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+            padding-right: 40px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 16px;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 50px 20px;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .success-icon {
+            font-size: 70px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .success-message h3 {
+            font-size: 32px;
+            color: var(--navy);
+            margin-bottom: 15px;
+        }
+        
+        .success-message p {
+            font-size: 18px;
+            color: #4a5568;
+        }
+
+        /* CTA Banner */
+        .cta-banner {
+            background-color: var(--saffron);
+            color: var(--navy);
+            padding: 80px 0;
+            text-align: center;
+            background-image: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.1) 75%, transparent 75%, transparent);
+            background-size: 60px 60px;
+        }
+
+        .cta-banner h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: var(--navy);
+        }
+
+        .cta-banner p {
+            font-size: 22px;
+            margin-bottom: 40px;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #050b14;
+            color: #8a99a8;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 26px;
+            color: white;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-links a {
+            color: #8a99a8;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--saffron);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .course-grid, .features-grid, .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero h1 {
+                font-size: 48px;
+            }
+            .about-grid {
+                gap: 50px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .course-grid, .features-grid, .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-image {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+            .offline-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .offline-card-right {
+                text-align: left;
+                margin-top: 25px;
+                border-left: none;
+                padding-left: 0;
+                border-top: 1px solid rgba(255,255,255,0.2);
+                padding-top: 25px;
+                width: 100%;
+            }
+            .offline-card .badge {
+                position: relative;
+                top: 0;
+                right: 0;
+                display: inline-block;
+                margin-bottom: 20px;
+            }
+            .hero {
+                padding: 140px 0 80px;
+            }
+            .hero h1 {
+                font-size: 38px;
+            }
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero-stats {
+                gap: 30px;
+                padding: 20px 0;
+            }
+            .stat-item {
+                flex: 1 1 40%;
+            }
+            .form-container {
+                padding: 40px 25px;
+            }
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .section-title {
+                font-size: 32px;
+            }
+            .cta-banner h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SVG Definitions for reuse -->
+    <svg style="display:none;">
+        <symbol id="icon-whatsapp" viewBox="0 0 448 512">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-2.6-4.5-1.1-6.9 1.6-9.6 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.2 3.7-5.6 5.5-9.3 1.9-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+            <path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo cinzel">Biswajit Adhikarry</a>
+            <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20am%20interested%20in%20joining%20your%20astrology%20and%20vastu%20courses.%20Please%20share%20more%20details." target="_blank" class="btn btn-primary">
+                <svg><use href="#icon-whatsapp"></use></svg> Contact Adhikarry
+            </a>
+        </div>
+    </nav>
+
+    <!-- Floating WA -->
+    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20have%20a%20query%20regarding%20the%20courses." target="_blank" class="floating-wa" aria-label="Chat on WhatsApp">
+        <svg><use href="#icon-whatsapp"></use></svg>
+    </a>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="mandala-bg"></div>
+        <div class="container hero-content">
+            <span class="eyebrow reveal">Divine Knowledge Awaits</span>
+            <h1 class="cinzel reveal">Transform Your Destiny with Ancient Wisdom</h1>
+            <p class="reveal">Master Vedic Astrology and Vastu Shastra with professional astrologer Sri Biswajit Adhikarry. Learn the secrets of the cosmos to guide yourself and others to success.</p>
+            
+            <div class="hero-stats reveal">
+                <div class="stat-item">
+                    <span class="stat-number">12+</span>
+                    <span class="stat-label">Years Exp</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5,000+</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1,200+</span>
+                    <span class="stat-label">Field Visits</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Courses</span>
+                </div>
+            </div>
+
+            <div class="hero-btns reveal">
+                <a href="#courses" class="btn btn-primary">Explore Courses</a>
+                <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20am%20interested%20in%20joining%20your%20astrology%20and%20vastu%20courses." target="_blank" class="btn btn-secondary">
+                    <svg><use href="#icon-whatsapp"></use></svg> Consult on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="./profile.jpg" alt="Guruji Sri Biswajit Adhikarry" loading="lazy" style="object-position: top;" />
+                </div>
+                <div class="about-content reveal">
+                    <h2 class="cinzel">Meet Sri Biswajit Adhikarry</h2>
+                    <p>Sri Biswajit Adhikarry is a highly revered professional astrologer, Vastu expert, and spiritual guide from India. With over a decade of profound experience in Vedic sciences, he has transformed the lives of thousands through precise predictions and powerful remedies.</p>
+                    <p>His teaching methodology simplifies complex ancient scriptures into practical, modern-day applications, making him the most sought-after mentor for students worldwide aiming to build a successful career in occult sciences.</p>
+                    
+                    <ul class="credentials-list">
+                        <li>🔱 Recognized Vedic Astrology Scholar</li>
+                        <li>🏛️ Master of Industrial & Residential Vastu</li>
+                        <li>💎 Expert in Gemstone Recommendation</li>
+                        <li>🔥 Specialist in Ancient Tantra Remedies</li>
+                    </ul>
+
+                    <a href="https://wa.me/919062383715?text=Pranam%20Guruji%2C%20I%20would%20like%20to%20know%20more%20about%20your%20journey%20and%20courses." target="_blank" class="btn btn-navy">
+                        <svg><use href="#icon-whatsapp"></use></svg> Speak with Biswajit
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses section-padding" id="courses">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title light cinzel">Premium Certification Courses</h2>
+                <p class="section-subtitle light">Choose from our comprehensive curriculum designed for beginners to advanced practitioners. Every course empowers you with profound cosmic knowledge.</p>
+            </div>
+
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">Professional Vastu Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 10 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹1,500</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Professional%20Vastu%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">Technical Vastu Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 5 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹5,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Technical%20Vastu%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">AstroVastu Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 5 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹5,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20AstroVastu%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">45 Devta Field Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 5 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹5,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%2045%20Devta%20Field%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">Basic Astrology Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 15 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹3,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Basic%20Astrology%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 6 (Popular) -->
+                <div class="course-card reveal">
+                    <div class="badge">⭐ Most Popular</div>
+                    <h3 class="course-title cinzel">Advance Astrology Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 24 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹12,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Advance%20Astrology%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 7 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">Medical Astrology Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 5 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹5,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Medical%20Astrology%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 8 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">Stream Selection Astrology</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 3 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹3,000</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Stream%20Selection%20Astrology%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Course 9 -->
+                <div class="course-card reveal">
+                    <h3 class="course-title cinzel">Gemstone Prediction Course</h3>
+                    <ul class="course-features">
+                        <li><svg><use href="#icon-check"></use></svg> Duration: 3 Days</li>
+                        <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                        <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                        <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                    </ul>
+                    <div class="course-price cinzel">₹1,500</div>
+                    <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Gemstone%20Prediction%20Course." target="_blank" class="btn btn-primary">Enrol Now</a>
+                </div>
+
+                <!-- Offline Course -->
+                <div class="course-card offline-card reveal">
+                    <div class="badge">🔴 OFFLINE ONLY</div>
+                    <div class="offline-card-left">
+                        <h3 class="course-title cinzel">Tantra Remedy Class</h3>
+                        <ul class="course-features">
+                            <li><svg><use href="#icon-check"></use></svg> Duration: 15 Days</li>
+                            <li><svg><use href="#icon-check"></use></svg> PDF Study Material</li>
+                            <li><svg><use href="#icon-check"></use></svg> Class Recording</li>
+                            <li><svg><use href="#icon-check"></use></svg> Lifetime Access</li>
+                        </ul>
+                    </div>
+                    <div class="offline-card-right">
+                        <div class="course-price cinzel">₹15,000</div>
+                        <a href="https://wa.me/919062383715?text=Hi%20Guruji%2C%20I%20want%20to%20enrol%20in%20the%20Tantra%20Remedy%20Class%20(Offline)." target="_blank" class="btn btn-white">Enrol Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title cinzel">Why Learn With Us?</h2>
+                <p class="section-subtitle">We provide a holistic, deeply rooted traditional learning experience enhanced with modern support systems to ensure your success.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">📄</div>
+                    <h3 class="feature-title cinzel">PDF Material</h3>
+                    <p class="feature-desc">Comprehensive, easy-to-understand study notes provided for every chapter.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🎥</div>
+                    <h3 class="feature-title cinzel">Recordings</h3>
+                    <p class="feature-desc">Missed a class? Get high-quality video recordings of every live session.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">♾️</div>
+                    <h3 class="feature-title cinzel">Lifetime Access</h3>
+                    <p class="feature-desc">Your course portal and materials are yours to access forever, anytime.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🧘‍♂️</div>
+                    <h3 class="feature-title cinzel">Expert Guidance</h3>
+                    <p class="feature-desc">Learn directly from  Sri Biswajit Adhikarry and his team with personalized doubt clearing.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🌍</div>
+                    <h3 class="feature-title cinzel">Online & Offline</h3>
+                    <p class="feature-desc">Flexible learning modes. Study from home or join our immersive offline retreats.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">💬</div>
+                    <h3 class="feature-title cinzel">WhatsApp Support</h3>
+                    <p class="feature-desc">Dedicated premium support group for students to discuss and grow together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title light cinzel">Student Success Stories</h2>
+                <p class="section-subtitle light">Hear from our students who have transformed their lives and built successful practices after learning from Biswajit.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Guruji's Advance Astrology course is phenomenal. The way he decodes complex charts has given me the confidence to start my own consultation practice."</p>
+                    <div class="student-info">
+                        <div class="student-avatar cinzel">S</div>
+                        <div class="student-details">
+                            <span class="student-name">Sanjay K.</span>
+                            <span class="student-city">Delhi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"The Technical Vastu Course changed my perspective completely. No demolition remedies work like magic. Highly recommended to everyone!"</p>
+                    <div class="student-info">
+                        <div class="student-avatar cinzel">P</div>
+                        <div class="student-details">
+                            <span class="student-name">Priya M.</span>
+                            <span class="student-city">Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"I took the 45 Devta Field course. The depth of knowledge shared is simply mind-blowing. The PDF materials are my daily reference guide."</p>
+                    <div class="student-info">
+                        <div class="student-avatar cinzel">A</div>
+                        <div class="student-details">
+                            <span class="student-name">Amit S.</span>
+                            <span class="student-city">Kolkata</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Attending the Offline Tantra Remedy class was a spiritually awakening experience. Biswajit's energy and teachings are truly divine."</p>
+                    <div class="student-info">
+                        <div class="student-avatar cinzel">R</div>
+                        <div class="student-details">
+                            <span class="student-name">Rahul V.</span>
+                            <span class="student-city">Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Medical Astrology is such a complex subject, but Biswajit broke it down brilliantly in just 5 days. I am extremely grateful."</p>
+                    <div class="student-info">
+                        <div class="student-avatar cinzel">N</div>
+                        <div class="student-details">
+                            <span class="student-name">Neha P.</span>
+                            <span class="student-city">Pune</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"The lifetime access to recordings is a blessing. I keep revisiting the Basic Astrology lessons whenever I need a concept refreshed."</p>
+                    <div class="student-info">
+                        <div class="student-avatar cinzel">V</div>
+                        <div class="student-details">
+                            <span class="student-name">Vikram R.</span>
+                            <span class="student-city">Hyderabad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration section-padding" id="register">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title cinzel">Start Your Journey Today</h2>
+                <p class="section-subtitle">Fill out the registration form below to express your interest. Our team will reach out to you via WhatsApp to confirm your enrollment.</p>
+            </div>
+
+            <div class="form-container reveal">
+                <form id="registrationForm">
+                    <!-- WEB3FORMS CONFIG: Replace 'YOUR_ACCESS_KEY_HERE' with your real key -->
+                    <input type="hidden" name="access_key" id="web3formsKey" value="YOUR_ACCESS_KEY_HERE">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name *</label>
+                            <input type="text" id="fullName" class="form-control" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="waNumber" class="form-label">WhatsApp Number *</label>
+                            <input type="tel" id="waNumber" class="form-control" required placeholder="e.g. 9876543210">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address (Optional)</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="course" class="form-label">Select Course *</label>
+                            <select id="course" class="form-control" required>
+                                <option value="" disabled selected>Choose a course...</option>
+                                <option value="Professional Vastu Course">Professional Vastu Course (₹1,500)</option>
+                                <option value="Technical Vastu Course">Technical Vastu Course (₹5,000)</option>
+                                <option value="AstroVastu Course">AstroVastu Course (₹5,000)</option>
+                                <option value="45 Devta Field Course">45 Devta Field Course (₹5,000)</option>
+                                <option value="Basic Astrology Course">Basic Astrology Course (₹3,000)</option>
+                                <option value="Advance Astrology Course">Advance Astrology Course (₹12,000)</option>
+                                <option value="Medical Astrology Course">Medical Astrology Course (₹5,000)</option>
+                                <option value="Stream Selection Astrology Course">Stream Selection Astrology Course (₹3,000)</option>
+                                <option value="Gemstone Prediction Course">Gemstone Prediction Course (₹1,500)</option>
+                                <option value="Tantra Remedy Class (OFFLINE)">Tantra Remedy Class OFFLINE (₹15,000)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="message" class="form-label">Message (Optional)</label>
+                        <textarea id="message" class="form-control" placeholder="Any specific questions for Biswajit's team?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">Register Interest via WhatsApp</button>
+                </form>
+
+                <div id="successMessage" class="success-message">
+                    <div class="success-icon">🙏</div>
+                    <h3 class="cinzel">Namaste!</h3>
+                    <p>Your registration interest has been saved successfully.</p>
+                    <p>A WhatsApp chat has been opened for you to send your confirmation message. Biswajit's team will contact you shortly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container reveal">
+            <h2 class="cinzel">Still have doubts about which course to choose?</h2>
+            <p>Connect with our expert counselors directly on WhatsApp to get personalized guidance based on your current knowledge and goals.</p>
+            <a href="https://wa.me/919062383715?text=Hi%20team%2C%20I%20need%20guidance%20on%20which%20astrology/vastu%20course%20is%20right%20for%20me." target="_blank" class="btn btn-navy">
+                <svg><use href="#icon-whatsapp"></use></svg> Chat with Counselor
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo cinzel">Sri Biswajit Adhikarry</div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#courses">Courses</a>
+                    <a href="#register">Register</a>
+                    <a href="https://wa.me/919062383715" target="_blank">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sri Biswajit Adhikarry Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Scroll reveal animation
+            const reveals = document.querySelectorAll('.reveal');
+            
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 120;
+                
+                reveals.forEach(reveal => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+            
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger once on load
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Form Submission Handler
+            const form = document.getElementById('registrationForm');
+            const successMsg = document.getElementById('successMessage');
+            
+            if (form) {
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    const submitBtn = form.querySelector('.form-submit');
+                    const originalBtnText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = 'Submitting...';
+                    submitBtn.disabled = true;
+
+                    const name = document.getElementById('fullName').value.trim();
+                    const waNumber = document.getElementById('waNumber').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const course = document.getElementById('course').value;
+                    const msgText = document.getElementById('message').value.trim();
+                    const web3Key = document.getElementById('web3formsKey').value;
+                    
+                    if (!name || !waNumber || !course) {
+                        alert('Please fill in all required fields.');
+                        submitBtn.innerHTML = originalBtnText;
+                        submitBtn.disabled = false;
+                        return;
+                    }
+                    
+                    // Save lead to localStorage
+                    const lead = { name, waNumber, email, course, message: msgText, timestamp: new Date().toISOString() };
+                    let leads = [];
+                    try {
+                        const storedLeads = localStorage.getItem('astrology_leads');
+                        if (storedLeads) leads = JSON.parse(storedLeads);
+                    } catch (err) { leads = []; }
+                    leads.push(lead);
+                    localStorage.setItem('astrology_leads', JSON.stringify(leads));
+                    
+                    // Web3Forms Integration
+                    if (web3Key && web3Key !== 'YOUR_ACCESS_KEY_HERE') {
+                        try {
+                            await fetch('https://api.web3forms.com/submit', {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                                body: JSON.stringify({
+                                    access_key: web3Key,
+                                    subject: 'New Registration: ' + course,
+                                    name: name,
+                                    phone: waNumber,
+                                    email: email || 'no-email-provided@example.com',
+                                    course: course,
+                                    message: msgText
+                                })
+                            });
+                        } catch(err) { console.error('Web3Forms Error', err); }
+                    }
+                    
+                    // Format WhatsApp message
+                    const waMessage = "🙏 Namaste " + name + "!\nThank you for registering your interest in: *" + course + "*\nGuruji's team will contact you shortly to confirm your enrolment and share payment details.\n— Sri Biswajit Adhikarry Academy";
+                    
+                    // Format phone number
+                    let formattedNumber = waNumber.replace(/\\D/g, '');
+                    if(formattedNumber.length === 10) formattedNumber = '91' + formattedNumber;
+                    
+                    // Open WhatsApp in new tab
+                    const waUrl = 'https://wa.me/' + formattedNumber + '?text=' + encodeURIComponent(waMessage);
+                    window.open(waUrl, '_blank');
+                    
+                    // Show success state
+                    form.style.display = 'none';
+                    successMsg.style.display = 'block';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
